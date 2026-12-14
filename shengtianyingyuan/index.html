@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圣天影院_圣天影院在线选座_圣天影院影讯与场次查询</title>
+<meta name="description" content="圣天影院官方品牌站，提供圣天影院每日影讯、在线选座、会员权益、IMAX影厅介绍与观影攻略，带你感受沉浸式观影体验。">
+<meta name="keywords" content="圣天影院,圣天影院影讯,圣天影院选座,圣天影院会员">
+<meta name="theme-color" content="#10263f">
+<link rel="canonical" href="https://www.shengtiancinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "圣天影院",
+  "description": "圣天影院是一家以沉浸式视听体验为核心的连锁影院品牌，提供激光巨幕、IMAX影厅、杜比全景声厅与会员专属观影服务。",
+  "url": "https://www.shengtiancinema.example/",
+  "telephone": "400-826-6688",
+  "openingHours": "Mo-Su 09:00-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星海路188号天幕广场5层",
+    "addressLocality": "上海市",
+    "addressRegion": "上海市",
+    "postalCode": "200000",
+    "addressCountry": "CN"
+  },
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
+  "priceRange": "¥¥",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "3621"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#10263f;
+  --ink-2:#1b3a5c;
+  --deep:#0a1a2b;
+  --accent:#e2a13a;
+  --accent-2:#ffc96b;
+  --teal:#12a3a0;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --line:#dbe4ef;
+  --muted:#5a6e85;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,38,63,.10);
+  --shadow-lg:0 20px 50px rgba(16,38,63,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--deep)}
+
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(10,26,43,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  color:#fff;font-weight:800;font-size:1.22rem;letter-spacing:.06em;
+}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),#c97f1c);
+  display:grid;place-items:center;color:var(--deep);font-size:1.1rem;font-weight:900;
+  box-shadow:0 6px 18px rgba(226,161,58,.4);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:#9fb6cd}
+
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:#cfe0f0;font-size:.95rem;padding:.5rem .78rem;border-radius:10px;
+  transition:background .22s ease,color .22s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(226,161,58,.16);color:#fff}
+.nav a.active{color:var(--accent-2)}
+
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.42rem .78rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.96)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf2fa;
+  background:
+    radial-gradient(1100px 500px at 82% 8%,rgba(18,163,160,.28),transparent 60%),
+    radial-gradient(800px 480px at 8% 92%,rgba(226,161,58,.22),transparent 62%),
+    linear-gradient(160deg,#0a1a2b 0%,#10263f 52%,#17365a 100%);
+  padding:4.6rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.7;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.16em;color:var(--accent-2);
+  border:1px solid rgba(226,161,58,.42);border-radius:99px;
+  padding:.3rem .85rem;margin-bottom:1rem;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#c3d6e8;font-size:1.02rem;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.78rem 1.5rem;font-size:.96rem;font-weight:700;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .22s ease,background .22s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#c9861f);color:#1a1204;box-shadow:0 10px 26px rgba(226,161,58,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(226,161,58,.44)}
+.btn-ghost{background:rgba(255,255,255,.07);color:#eaf2fa;border-color:rgba(255,255,255,.24)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#9fb6cd}
+
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.14);
+}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(10,26,43,.82);backdrop-filter:blur(6px);
+  color:#eaf2fa;font-size:.82rem;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid rgba(255,255,255,.16);
+}
+
+/* ---------- Section common ---------- */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem;max-width:62ch}
+.sec-head .kicker{
+  color:var(--teal);font-weight:800;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.5rem,2.4vw,2.05rem);margin:0 0 .6rem;line-height:1.35;font-weight:800;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* ---------- Filters + search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;
+  flex:1 1 260px;max-width:360px;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-family:inherit;font-size:.94rem;
+  color:var(--ink);flex:1;min-width:0;
+}
+.search-box span{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:99px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:all .2s ease;
+}
+.tag:hover{border-color:var(--accent);color:var(--ink)}
+.tag[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* ---------- Movie cards ---------- */
+.movie-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;
+}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;
+}
+.movie-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d8e8}
+.movie-card figure{margin:0;position:relative;overflow:hidden;background:#0a1a2b}
+.movie-card figure img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .5s ease}
+.movie-card:hover figure img{transform:scale(1.06)}
+.hall-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,26,43,.85);color:var(--accent-2);
+  font-size:.74rem;font-weight:700;padding:.24rem .6rem;border-radius:8px;letter-spacing:.05em;
+}
+.movie-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-body h3{margin:0;font-size:1.06rem;font-weight:800;line-height:1.4}
+.movie-meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.55rem}
+.movie-desc{font-size:.9rem;color:#3f556e;margin:0}
+.movie-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:99px;
+  padding:.3rem .8rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--ink)}
+.like-btn.liked{background:#fff3e0;border-color:var(--accent);color:#a26714;font-weight:700}
+.fav-btn{
+  background:transparent;border:0;font-size:1.15rem;cursor:pointer;line-height:1;
+  color:#b9c6d6;transition:transform .2s ease,color .2s ease;padding:.2rem;
+}
+.fav-btn:hover{color:var(--accent);transform:scale(1.15)}
+.fav-btn.on{color:var(--accent)}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ---------- Experience / Halls ---------- */
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.hall-card{
+  background:linear-gradient(170deg,#ffffff,#eef4fb);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .24s ease,box-shadow .24s ease;
+}
+.hall-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.hall-icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--ink),var(--teal));color:#fff;font-size:1.2rem;margin-bottom:.9rem;
+}
+.hall-card h3{margin:0 0 .5rem;font-size:1.08rem}
+.hall-card p{margin:0;font-size:.92rem;color:#415a74}
+
+/* ---------- Split feature ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:0 0 .8rem;line-height:1.4}
+.split p{color:#415a74;font-size:.98rem}
+.split ul{padding-left:1.1rem;color:#415a74;font-size:.95rem}
+.split li{margin-bottom:.4rem}
+
+/* ---------- News list ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+  display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center;justify-content:space-between;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:#c9d8e8;box-shadow:var(--shadow)}
+.news-item h3{margin:0;font-size:1.02rem;flex:1 1 320px}
+.news-item time{font-size:.82rem;color:var(--teal);font-weight:700}
+.news-item p{margin:.3rem 0 0;font-size:.9rem;color:var(--muted);flex:1 1 100%}
+.copy-btn{
+  background:#eef4fb;border:1px solid var(--line);border-radius:10px;
+  padding:.36rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  transition:all .2s ease;white-space:nowrap;
+}
+.copy-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.15rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.faq details[open]{border-color:#c9d8e8;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:900;transition:transform .2s ease}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:#415a74}
+
+/* ---------- CTA membership ---------- */
+.cta-band{
+  background:
+    radial-gradient(700px 320px at 15% 15%,rgba(18,163,160,.3),transparent 62%),
+    linear-gradient(120deg,#10263f,#1b3a5c);
+  color:#eaf2fa;border-radius:24px;padding:2.6rem 2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.2vw,1.8rem)}
+.cta-band p{color:#c3d6e8;margin:0 0 1.2rem;font-size:.96rem}
+.cta-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.cta-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:#dfeaf5;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:12px;padding:.65rem .9rem;
+}
+.cta-list li b{color:var(--accent-2)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--deep);color:#a9bdd2;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#a9bdd2;transition:color .2s ease}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-about p{font-size:.9rem;line-height:1.8;margin:.7rem 0 0;color:#93aac2}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f97b0;
+}
+
+/* ---------- Toast & top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);z-index:200;
+  transition:transform .32s cubic-bezier(.2,.9,.3,1.2),opacity .32s ease;opacity:0;
+  border:1px solid rgba(226,161,58,.4);
+}
+#toast.show{transform:translate(-50%,0);opacity:1}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--ink);color:#fff;border:1px solid rgba(255,255,255,.18);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;box-shadow:var(--shadow-lg);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--ink-2)}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero p{max-width:none}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#0a1a2b;padding:.7rem 1rem 1rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;box-shadow:var(--shadow-lg);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem;font-size:.98rem}
+  .nav-toggle{display:inline-block}
+  section{padding:2.6rem 0}
+  .hero{padding:3.2rem 0 2.8rem}
+  .hero-stats{gap:1.4rem}
+  .hero-actions .btn{flex:1 1 46%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .movie-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .movie-body{padding:.85rem}
+  .movie-desc{font-size:.86rem}
+  .cta-band{padding:1.8rem 1.3rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem}
+  .movie-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="圣天影院 首页">
+      <span class="logo-mark" aria-hidden="true">圣</span>
+      <span>圣天影院<small>SHENGTIAN CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#schedule">今日影讯</a>
+      <a href="#halls">影厅设施</a>
+      <a href="#service">观影服务</a>
+      <a href="#news">影院快讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#vip">会员中心</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">沉浸式观影 · 激光巨幕</span>
+        <h1>圣天影院，让每一帧光影都<em>值得入场</em></h1>
+        <p>圣天影院以专业放映技术、宽阔银幕与环绕声场为核心，提供每日影讯查询、在线选座与会员专属服务，让观众在舒适座位与清晰画面中，专注享受一部电影。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日影讯</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>32</b><span>全品牌影厅</span></div>
+          <div class="stat"><b>4K</b><span>激光放映</span></div>
+          <div class="stat"><b>18</b><span>年放映经验</span></div>
+          <div class="stat"><b>120万+</b><span>年度观影人次</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="圣天影院激光巨幕影厅内的红色座椅与银幕" loading="eager" width="1200" height="750">
+        <span class="hero-badge">1号激光巨幕厅 · 银幕宽24米</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 今日影讯 -->
+  <section id="schedule" class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">Today's Showtimes</span>
+      <h2>圣天影院今日影讯与场次选择</h2>
+      <p>按类型筛选、按片名搜索，即可快速找到今日想看的影片。每部影片均标注推荐影厅、影片时长与观众口碑，便于安排观影时间。场次信息每日更新，电子票可在影院自助机直接取票入场。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <label for="movieSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="movieSearch" type="search" placeholder="输入片名或类型，如：星际、动画" autocomplete="off">
+      </div>
+      <div class="tags" role="group" aria-label="影片类型筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部影片</button>
+        <button class="tag" data-tag="科幻" aria-pressed="false">科幻</button>
+        <button class="tag" data-tag="动画" aria-pressed="false">动画</button>
+        <button class="tag" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="tag" data-tag="悬疑" aria-pressed="false">悬疑</button>
+      </div>
+    </div>
+
+    <div class="movie-grid" id="movieGrid">
+
+      <article class="movie-card" data-tag="科幻" data-name="星海边境">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="科幻电影《星海边境》在圣天影院IMAX厅放映的宣传海报画面" loading="lazy" width="600" height="750">
+          <span class="hall-badge">IMAX 厅</span>
+        </figure>
+        <div class="movie-body">
+          <h3>星海边境</h3>
+          <div class="movie-meta"><span>科幻 / 143分钟</span><span>14:20 · 19:30</span></div>
+          <p class="movie-desc">深空探索题材，长镜头与低频音效结合，适合在圣天影院大银幕体验。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="286" aria-pressed="false">👍 想看 <span class="num">286</span></button>
+            <button class="fav-btn" aria-label="收藏《星海边境》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tag="动画" data-name="云端小站">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="动画电影《云端小站》温馨场景，圣天影院周末亲子专场推荐" loading="lazy" width="600" height="750">
+          <span class="hall-badge">亲子厅</span>
+        </figure>
+        <div class="movie-body">
+          <h3>云端小站</h3>
+          <div class="movie-meta"><span>动画 / 96分钟</span><span>10:10 · 16:00</span></div>
+          <p class="movie-desc">手绘风格亲子动画，圣天影院亲子厅配备柔光与可调座位，适合家庭观影。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="174" aria-pressed="false">👍 想看 <span class="num">174</span></button>
+            <button class="fav-btn" aria-label="收藏《云端小站》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tag="剧情" data-name="长街灯火">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="剧情电影《长街灯火》中城市夜景的拍摄画面，圣天影院艺术厅放映" loading="lazy" width="600" height="750">
+          <span class="hall-badge">艺术厅</span>
+        </figure>
+        <div class="movie-body">
+          <h3>长街灯火</h3>
+          <div class="movie-meta"><span>剧情 / 118分钟</span><span>13:00 · 21:05</span></div>
+          <p class="movie-desc">城市生活群像叙事，圣天影院艺术厅以中性色温还原导演调色意图。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="219" aria-pressed="false">👍 想看 <span class="num">219</span></button>
+            <button class="fav-btn" aria-label="收藏《长街灯火》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tag="悬疑" data-name="第十三号检票口">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=600&q=80" alt="悬疑电影《第十三号检票口》暗调场景，圣天影院杜比全景声厅放映" loading="lazy" width="600" height="750">
+          <span class="hall-badge">杜比全景声</span>
+        </figure>
+        <div class="movie-body">
+          <h3>第十三号检票口</h3>
+          <div class="movie-meta"><span>悬疑 / 127分钟</span><span>15:40 · 20:10</span></div>
+          <p class="movie-desc">声场层次丰富，圣天影院杜比全景声厅建议后排中轴座位以获得环绕效果。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="312" aria-pressed="false">👍 想看 <span class="num">312</span></button>
+            <button class="fav-btn" aria-label="收藏《第十三号检票口》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tag="科幻" data-name="白昼轨道">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="科幻影片《白昼轨道》中轨道空间站的画面，圣天影院激光巨幕厅放映" loading="lazy" width="600" height="750">
+          <span class="hall-badge">激光巨幕</span>
+        </figure>
+        <div class="movie-body">
+          <h3>白昼轨道</h3>
+          <div class="movie-meta"><span>科幻 / 135分钟</span><span>11:30 · 18:00</span></div>
+          <p class="movie-desc">画面亮度要求高，圣天影院激光巨幕厅在高对比场景中细节表现稳定。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="241" aria-pressed="false">👍 想看 <span class="num">241</span></button>
+            <button class="fav-btn" aria-label="收藏《白昼轨道》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tag="剧情" data-name="海风来信">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80" alt="剧情片《海风来信》拍摄现场剪影，圣天影院标准厅推荐场次" loading="lazy" width="600" height="750">
+          <span class="hall-badge">标准厅</span>
+        </figure>
+        <div class="movie-body">
+          <h3>海风来信</h3>
+          <div class="movie-meta"><span>剧情 / 108分钟</span><span>09:50 · 17:25</span></div>
+          <p class="movie-desc">舒缓叙事节奏，适合午后场次，圣天影院标准厅票价友好、位置宽松。</p>
+          <div class="movie-foot">
+            <button class="like-btn" data-count="158" aria-pressed="false">👍 想看 <span class="num">158</span></button>
+            <button class="fav-btn" aria-label="收藏《海风来信》" aria-pressed="false">☆</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 影厅设施 -->
+  <section id="halls" class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">Cinema Facilities</span>
+      <h2>圣天影院影厅配置与放映技术</h2>
+      <p>不同影片对银幕尺寸、亮度与声场的要求各不相同。圣天影院按片源特性设置五类影厅，观众可在选座时查看影厅参数，选择更匹配的观看位置与观影节奏。</p>
+    </div>
+    <div class="halls">
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">🎞</div>
+        <h3>激光巨幕厅</h3>
+        <p>24米宽银幕搭配4K激光放映，亮度均匀度高，适合动作场面密集与高对比度的商业大片，前排视角冲击力明显。</p>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">🔊</div>
+        <h3>杜比全景声厅</h3>
+        <p>顶部与环绕共64路声道，声音可精确定位到座位周围。推荐中后区中轴位置，可兼顾画面与声场平衡。</p>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">👨‍👩‍👧</div>
+        <h3>亲子观影厅</h3>
+        <p>柔光环境、可调节座椅与加宽过道，配备儿童安全踏步。周末上午安排专属场次，方便家庭团体入场。</p>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">🎨</div>
+        <h3>艺术放映厅</h3>
+        <p>以中性色温为基准，保留影片原有调色风格，常用于文艺片与纪录片专场，座位数较少，观影环境更安静。</p>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">💺</div>
+        <h3>零重力宽座厅</h3>
+        <p>1.4米座间距、电动腿部支撑与扶手置物空间，长片观影也不易疲劳，是圣天影院会员的常选影厅。</p>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon" aria-hidden="true">♿</div>
+        <h3>无障碍影厅</h3>
+        <p>设轮椅专座与坡道入口，配备助听设备接口与语音提示系统，可提前一天预约场次，工作人员全程协助。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影服务 -->
+  <section id="service" class="wrap reveal">
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="圣天影院大厅自助取票机与观众入场排队场景" loading="lazy" width="900" height="675">
+      </div>
+      <div>
+        <span class="kicker" style="color:var(--teal);font-weight:800;font-size:.8rem;letter-spacing:.18em">Guest Service</span>
+        <h2>从选座到入场，圣天影院把细节做完</h2>
+        <p>观影体验往往取决于开场前十分钟。圣天影院把取票、入场、座位引导与影厅环境这几件事做细，让观众把注意力留给银幕。</p>
+        <ul>
+          <li><b>在线选座：</b>实时座位图显示已售与可选座位，锁定后15分钟内完成支付即可保留座位。</li>
+          <li><b>自助取票：</b>大厅设6台取票机，扫码或输入取票码即可出票，高峰期分散排队。</li>
+          <li><b>准点开场：</b>正片开场前10分钟入场，迟到观众由工作人员引导至就近座位，避免遮挡视线。</li>
+          <li><b>影厅空气与温控：</b>每场结束强制换气，全年保持在22至24摄氏度，减少闷热与噪音干扰。</li>
+          <li><b>餐饮静音区：</b>划定用餐区域，影厅内禁止气味明显的食品，保证空气清新。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影院快讯 -->
+  <section id="news" class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">Cinema News</span>
+      <h2>圣天影院快讯与近期活动</h2>
+      <p>以下是圣天影院近期发布的放映计划、影厅升级与观众体验相关信息。点击右侧按钮可复制当前条目链接，方便转发给同行观影的朋友。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div style="flex:1 1 100%">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>圣天影院冬季影展启幕，艺术厅连续三周展映经典修复版本</h3>
+          <p>本次影展精选十二部修复影片，全部采用原版比例放映，艺术厅座位数调整为每场96座，为观众保留更舒适的观看距离。影展期间工作日场次提供会员专属折扣。</p>
+        </div>
+        <button class="copy-btn" data-copy="圣天影院冬季影展启幕，艺术厅连续三周展映经典修复版本">复制链接</button>
+      </article>
+      <article class="news-item">
+        <div style="flex:1 1 100%">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>圣天影院巨幕厅完成激光光源升级，亮度提升约35%</h3>
+          <p>升级后巨幕厅在暗部细节与高光层次之间取得更平衡的表现，高帧率影片放映稳定性同步提升。升级期间影厅按计划分时段停厅，未影响观众正常观影安排。</p>
+        </div>
+        <button class="copy-btn" data-copy="圣天影院巨幕厅完成激光光源升级，亮度提升约35%">复制链接</button>
+      </article>
+      <article class="news-item">
+        <div style="flex:1 1 100%">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>亲子专场新增上午时段，圣天影院亲子厅调整入场动线</h3>
+          <p>周六周日上午增加两场亲子专场，亲子厅入口与标准厅动线分离，减少人流交叉。家长可在选座时查看亲子场标识，儿童座椅按身高配置坐垫。</p>
+        </div>
+        <button class="copy-btn" data-copy="亲子专场新增上午时段，圣天影院亲子厅调整入场动线">复制链接</button>
+      </article>
+      <article class="news-item">
+        <div style="flex:1 1 100%">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>圣天影院会员积分兑换新增餐饮券与免费升舱权益</h3>
+          <p>会员积分可用于兑换爆米花套餐与饮品券，也可在使用时申请同场次升舱，把标准厅座位升级到宽座厅。权益按会员等级分档，详情可在会员中心查看。</p>
+        </div>
+        <button class="copy-btn" data-copy="圣天影院会员积分兑换新增餐饮券与免费升舱权益">复制链接</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- VIP CTA -->
+  <section id="vip" class="wrap reveal">
+    <div class="cta-band">
+      <div>
+        <h2>加入圣天影院会员，观影更从容</h2>
+        <p>会员账户集中管理购票记录、积分与优惠券，选座时自动匹配可用权益，无需重复核对。生日当月与特定会员日另有专属折扣场次。</p>
+        <a class="btn btn-primary" href="#schedule">立即查看场次</a>
+      </div>
+      <ul class="cta-list">
+        <li><span>★</span><span><b>积分累积：</b>每笔消费按实付金额累积积分，积分可直接抵扣影票与餐饮。</span></li>
+        <li><span>★</span><span><b>专属场次：</b>会员日固定开放折扣场，热门时段优先释放部分座位。</span></li>
+        <li><span>★</span><span><b>升舱权益：</b>同场次有余座时可申请升级宽座厅，出行更舒适。</span></li>
+        <li><span>★</span><span><b>取票便捷：</b>会员码绑定电子票，扫码入场，减少排队时间。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>圣天影院常见问题解答</h2>
+      <p>关于选座、退改签、会员权益与无障碍服务的常见疑问，集中整理如下，点击问题即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>圣天影院在线选座后可以修改或退票吗？</summary>
+        <p>开场前两小时可在订单页自行申请退票，费用按平台规则结算；开场前不足两小时需到影院服务台办理。改签场次时如目标场次有余座，可在订单页直接换座，差价按实际票价多退少补。</p>
+      </details>
+      <details>
+        <summary>如何选择较合适的观影座位？</summary>
+        <p>巨幕厅建议选择第6至9排的中轴区域，画面包裹感更强；杜比全景声厅建议中后区中轴座位，声场定位更均衡；亲子厅靠过道的位置便于进出。艺术厅座位较少，第3至5排即可获得较完整视野。</p>
+      </details>
+      <details>
+        <summary>会员积分有有效期吗？</summary>
+        <p>积分自获得之日起两年内有效，过期前会在会员中心提醒。积分可兑换影票、餐饮券与升舱权益，兑换后不支持退换，建议按实际观影计划使用。</p>
+      </details>
+      <details>
+        <summary>圣天影院的无障碍影厅如何预约？</summary>
+        <p>可通过影院服务热线或现场服务台提前一天预约轮椅专座与助听设备。预约后工作人员会协助规划入场路线与座位，观影结束前也会提示离场时间，避免拥挤。</p>
+      </details>
+      <details>
+        <summary>影院内可以携带外带食品吗？</summary>
+        <p>气味明显的食品与易洒饮品不建议带入影厅，可在用餐静音区享用。圣天影院影厅内销售爆米花、坚果与无糖饮品，会员消费同样累积积分。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>圣天影院</h3>
+        <p>以激光巨幕、杜比全景声与舒适座位为核心的连锁影院品牌，持续更新影讯与场次信息，为观众提供完整的选座、取票与观影服务体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#schedule">今日影讯</a></li>
+          <li><a href="#halls">影厅设施</a></li>
+          <li><a href="#service">观影服务</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li><a href="#vip">会员中心</a></li>
+          <li><a href="#news">影院快讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系圣天影院</h3>
+        <ul>
+          <li>服务热线：400-826-6688</li>
+          <li>营业时间：09:00—24:00</li>
+          <li>地址：上海市星海路188号天幕广场5层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 圣天影院 版权所有</span>
+      <span>沉浸式视听体验 · 每日影讯更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 影片筛选 + 搜索 */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.movie-card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('movieSearch');
+  var currentTag = '全部';
+
+  var emptyNote = document.createElement('div');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到符合条件的影片，换个片名或切换类型试试。';
+  emptyNote.style.display = 'none';
+  grid.appendChild(emptyNote);
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = card.getAttribute('data-name');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchQuery = !q || name.toLowerCase().indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim()){
+      /* 搜索时自动回到全部类型，避免组合条件导致空结果 */
+      tags.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-tag') === '全部' ? 'true' : 'false'); });
+      currentTag = '全部';
+    }
+    applyFilter();
+  });
+
+  /* 想看（点赞）计数 */
+  grid.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var numEl = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '👍 已想看 ' : '👍 想看 ';
+      if(liked) showToast('已加入想看清单');
+    });
+  });
+
+  /* 收藏状态切换 */
+  grid.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已收藏该影片' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') + ' — 圣天影院快讯';
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      } else {
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动出现动效 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
